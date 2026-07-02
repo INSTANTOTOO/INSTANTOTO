@@ -1,0 +1,208 @@
+<!doctype html>
+<html ⚡ lang="id">
+<head>
+  <meta charset="utf-8">
+  <link rel="canonical" href="https://contoh-domain-kamu.com/promo-lenovo">
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+  <title>Promo Lenovo Legion Go</title>
+
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style>
+  <noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+
+  <style amp-custom>
+:root{
+  --promo-bg-dark: #120e00;       /* Latar belakang kartu hitam kecoklatan/gelap hangat */
+  --promo-bg-dark2: #1f1a04;      /* Gradasi gelap */
+  --promo-yellow: #fbbf24;        /* Kuning Amber utama */
+  --promo-yellow-bright: #facc15; /* Kuning Cerah */
+  --promo-white: #ffffff;
+  --promo-slate: #94a3b8;
+}
+body{margin:0;background:#fef08a;font-family:'Inter',sans-serif}
+
+/* checkbox hack: hidden toggle controls the popup visibility */
+#promoCloseToggle{position:absolute;opacity:0;pointer-events:none}
+#promoCloseToggle:checked ~ .promo2-overlay{display:none}
+
+.promo2-overlay{
+  position:fixed;inset:0;z-index:999;
+  background:rgba(18,14,0,.85);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;
+  padding:18px;animation:p2fade .3s ease;
+}
+@keyframes p2fade{from{opacity:0}to{opacity:1}}
+
+.promo2-card{
+  position:relative;width:100%;max-width:420px;
+  background:linear-gradient(180deg,var(--promo-bg-dark2),var(--promo-bg-dark));
+  border-radius:20px;overflow:hidden;
+  box-shadow:0 30px 80px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(251,191,36,.2);
+  opacity:0;transform:translateY(30px) scale(.94);
+  animation:p2cardIn .5s cubic-bezier(.16,1,.3,1) .1s forwards;
+}
+@keyframes p2cardIn{to{opacity:1;transform:translateY(0) scale(1)}}
+
+.promo2-card::before{
+  content:'';position:absolute;inset:-1px;border-radius:20px;padding:1px;
+  background:conic-gradient(from 0deg, var(--promo-yellow-bright), transparent 30%, var(--promo-white), transparent 70%, var(--promo-yellow-bright));
+  -webkit-mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  animation:p2spin 5s linear infinite;pointer-events:none;opacity:.7;
+}
+@keyframes p2spin{to{transform:rotate(360deg)}}
+
+.promo2-close{
+  position:absolute;top:12px;right:12px;z-index:3;
+  width:30px;height:30px;border-radius:50%;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);
+  color:var(--promo-white);font-size:16px;line-height:28px;text-align:center;
+  cursor:pointer;display:block;transition:background .15s, transform .15s;
+}
+.promo2-close:hover{background:rgba(255,255,255,.18);transform:rotate(90deg)}
+
+.promo2-media{
+  position:relative;width:100%;overflow:hidden;
+  background:radial-gradient(circle at 30% 20%, #2e2502, var(--promo-bg-dark) 70%);
+}
+.promo2-media amp-img{
+  opacity:0;animation:p2imgIn .8s ease .25s forwards;
+}
+@keyframes p2imgIn{to{opacity:1}}
+
+.promo2-media::after{
+  content:'';position:absolute;top:0;left:-40%;width:35%;height:100%;
+  background:linear-gradient(100deg, transparent, rgba(250,204,21,.35), transparent);
+  animation:p2scan 2.6s ease-in-out .9s infinite;
+  pointer-events:none;z-index:2;
+}
+@keyframes p2scan{0%{left:-40%}45%{left:120%}100%{left:120%}}
+
+.promo2-badge{
+  position:absolute;top:14px;left:14px;z-index:3;
+  display:flex;align-items:center;gap:6px;
+  background:rgba(18,14,0,.85);border:1px solid rgba(251,191,36,.6);
+  color:var(--promo-yellow-bright);font-weight:600;font-size:11.5px;
+  padding:6px 12px 6px 10px;border-radius:999px;letter-spacing:.3px;
+  text-transform:uppercase;backdrop-filter:blur(4px);
+  opacity:0;animation:p2fadeSlide .5s ease .5s forwards;
+}
+.promo2-badge-dot{width:6px;height:6px;border-radius:50%;background:var(--promo-yellow-bright);animation:p2pulse 1.4s ease-in-out infinite}
+@keyframes p2pulse{0%,100%{box-shadow:0 0 0 0 rgba(250,204,21,.6)}50%{box-shadow:0 0 0 5px rgba(250,204,21,0)}}
+@keyframes p2fadeSlide{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+
+.promo2-body{padding:22px 22px 24px}
+
+.promo2-eyebrow{
+  color:var(--promo-yellow-bright);font-family:'Space Grotesk',sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  margin:0 0 8px;opacity:0;animation:p2fadeSlide .5s ease .55s forwards;
+}
+.promo2-title{
+  color:var(--promo-white);font-family:'Space Grotesk',sans-serif;
+  font-size:22px;font-weight:700;line-height:1.28;margin:0 0 10px;
+  opacity:0;animation:p2fadeSlide .5s ease .65s forwards;
+}
+.promo2-desc{
+  color:var(--promo-slate);font-size:13.5px;line-height:1.55;margin:0 0 16px;
+  opacity:0;animation:p2fadeSlide .5s ease .75s forwards;
+}
+
+.promo2-price-row{
+  display:flex;align-items:baseline;gap:10px;margin-bottom:6px;
+  opacity:0;animation:p2fadeSlide .5s ease .85s forwards;
+}
+.promo2-price-old{color:var(--promo-slate);font-size:13px;text-decoration:line-through}
+.promo2-price-new{
+  font-family:'Space Grotesk',sans-serif;color:var(--promo-white);
+  font-size:25px;font-weight:700;
+  background:linear-gradient(90deg, var(--promo-yellow-bright), #ffffff 40%, var(--promo-yellow-bright));
+  background-size:200% auto;-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;animation:p2shine 3s linear infinite;
+}
+@keyframes p2shine{to{background-position:200% center}}
+
+.promo2-save{
+  display:inline-block;color:var(--promo-yellow);font-size:12px;font-weight:600;
+  margin-bottom:18px;opacity:0;animation:p2fadeSlide .5s ease .9s forwards;
+}
+
+.promo2-cta{
+  position:relative;display:block;width:100%;text-align:center;box-sizing:border-box;
+  background:linear-gradient(135deg, var(--promo-yellow-bright), var(--promo-yellow));
+  color:#120e00;font-weight:700;
+  font-size:18px; 
+  font-family:'Space Grotesk',sans-serif;
+  padding:14px;border-radius:12px;border:1px solid transparent;cursor:pointer;
+  text-decoration:none;overflow:hidden;
+  opacity:0;animation:p2fadeSlide .5s ease 1s forwards;
+  transition:transform .18s, box-shadow .18s;
+}
+.promo2-cta::after{
+  content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(100deg, transparent, rgba(255,255,255,.6), transparent);
+  animation:p2ctaShine 2.8s ease-in-out infinite;
+}
+@keyframes p2ctaShine{0%{left:-60%}40%{left:130%}100%{left:130%}}
+
+.promo2-cta-secondary{
+  display:block;width:100%;text-align:center;margin-top:10px;box-sizing:border-box;
+  background:transparent;color:var(--promo-white);font-weight:600;
+  font-size:16px; 
+  padding:13px;border-radius:12px;border:1px solid rgba(251,191,36,.4);
+  cursor:pointer;text-decoration:none;
+  opacity:0;animation:p2fadeSlide .5s ease 1.05s forwards;
+}
+.promo2-cta-secondary:hover{background:rgba(251,191,36,.1)}
+
+.promo2-note{
+  text-align:center;color:var(--promo-slate);font-size:11px;margin-top:12px;
+  opacity:0;animation:p2fadeSlide .5s ease 1.15s forwards;
+}
+  </style>
+</head>
+<body>
+
+  <input type="checkbox" id="promoCloseToggle">
+
+  <div class="promo2-overlay" id="promo2Overlay">
+    <div class="promo2-card">
+      <label class="promo2-close" for="promoCloseToggle" aria-label="Tutup">×</label>
+
+      <div class="promo2-media">
+        <span class="promo2-badge"><span class="promo2-badge-dot"></span> Bonus new member 20%</span>
+        <amp-img src="https://i.postimg.cc/4drg5vpW/INSTANTOTO-PARLAY.webp"
+                 alt="Promo Lenovo Legion Go"
+                 width="800" height="800"
+                 layout="responsive"></amp-img>
+      </div>
+
+      <div class="promo2-body">
+        <p class="promo2-eyebrow">INSTANTOTO</p>
+        <h2 class="promo2-title">INSTANTOTO ⚽️ Link Login Event Bonus Agen Bola mix Parlay Piala Dunia 2026</h2>
+        <p class="promo2-desc">Minimal Depo 5K  · Minimal WD 30K · Minimal betting Togel 100 Perak · WD Berapapun Dibayar. Jangan Lewatkan Promo Ini.</p>
+
+        <div class="promo2-price-row">
+          <span class="promo2-price-new">⭐⭐⭐⭐⭐</span>
+        </div>
+        <span class="promo2-save"></span>
+
+        <a href="https://liberiafetp.com/" class="promo2-cta">LOGIN</a>
+        
+        <label class="promo2-cta-secondary" for="promoCloseToggle" 
+               on="tap:AMP.navigateTo(url='https://bit.ly/qwertyvip4')">
+               DAFTAR
+        </label>
+        
+        <p class="promo2-note">@COPYRIGHT 2026 SEO QWERTY</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
